@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LETHE 하강 안내서</title>
+<meta name="claude:search" content="크랙 스토리 챗 「LETHE：내려간 기억은 올라오지 않는다」의 소개 페이지. 스크롤할수록 양피지에서 심연으로 어두워지는 하강 안내서로, 프롤로그 웹툰, 눌러 보는 대우물 단면 지도, 유예를 넘기면 기억이 잔향으로 바래는 체험, 등불 계급, 하강자 명부와 표정 갤러리, 층별 크리처 도감, 기억 장부를 담았다. 메이드 인 어비스풍 하강 탐험 판타지 설정집, 캐릭터 소개 사이트.">
+<meta name="description" content="크랙 스토리 챗 「LETHE：내려간 기억은 올라오지 않는다」 소개. 프롤로그 웹툰, 베스나의 측량도, 기억 법칙, 등불 계급, 하강자 명부, 크리처 도감, 기억 장부.">
+<meta property="og:title" content="LETHE：내려간 기억은 올라오지 않는다">
+<meta property="og:description" content="깊이 내려갈수록 경이롭고, 올라오면 잊는다.">
+<meta property="og:image" content="img/banner.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* IDEA   하강 안내서. 위(에델·양피지)에서 아래(7층·심연)로 내려갈수록 바탕이 어두워진다
+   COLOUR 양피지 #e9dfc8 → 심연 #06080b · 잉크 #2b2118 · 등불 흰빛 #f4f0e6 · 기억 조각 ◆ 물빛 #8fe3e6 한 점
+   TYPE   Gowun Batang 제목·이야기 + Noto Sans KR 안내 */
+:root{color-scheme:dark;--paper:#e9dfc8;--paper2:#d9cba9;--ink:#2b2118;--ink2:#5b4a37;--deep:#06080b;--d1:#10151b;--d2:#182029;--light:#f4f0e6;--mute:#a9b2bd;--mem:#8fe3e6;--line:#2c3642}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--deep);color:var(--light);font:16.5px/1.8 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:"Gowun Batang",serif;font-weight:700;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.6vw,50px)}
+.band{padding:clamp(56px,8vw,110px) max(5vw,16px);position:relative}
+.wrap{max-width:1200px;margin:0 auto}
+.lead{font-family:"Gowun Batang",serif;font-size:clamp(17px,1.6vw,19px);max-width:62ch}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--mem);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:rgba(6,8,11,.82);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .in{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:0 max(5vw,16px);height:56px}
+nav .brand{font-family:"Gowun Batang",serif;font-weight:700;letter-spacing:.06em;color:var(--light);text-decoration:none;flex:none}
+nav .links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav .links a{flex:none;color:var(--mute);text-decoration:none;font-size:14px;padding:8px 10px;border-radius:6px}
+nav .links a:hover{color:var(--light);background:#ffffff10}
+#gauge{position:fixed;right:max(1.5vw,10px);top:50%;transform:translateY(-50%);z-index:15;display:flex;flex-direction:column;align-items:center;gap:8px;font:500 12px/1 "Noto Sans KR";color:var(--mute);pointer-events:none}
+#gauge .bar{width:3px;height:180px;background:#ffffff1c;border-radius:3px;position:relative}
+#gauge .bar i{position:absolute;left:-4px;width:11px;height:11px;border-radius:50%;background:var(--light);box-shadow:0 0 12px var(--light);top:0}
+#gauge b{font-weight:700;color:var(--light);writing-mode:vertical-rl}
+@media(max-width:900px){#gauge{display:none}}
+</style>
+<nav><div class="in"><a class="brand" href="#top">LETHE</a><div class="links">
+<a href="#prologue">프롤로그</a><a href="#map">측량도</a><a href="#rule">기억 법칙</a><a href="#lantern">등불</a><a href="#people">하강자 명부</a><a href="#creature">크리처</a><a href="#ledger">기억 장부</a>
+</div></div></nav>
+<div id="gauge" aria-hidden="true"><span>0m</span><div class="bar"><i id="gdot"></i></div><b id="gnum">에델</b></div>
+
+<style>
+#top{min-height:min(100svh,900px);display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;padding:110px max(5vw,16px) 80px}
+#top .bgi{position:absolute;inset:0;background:url(img/hero.webp) center 35%/cover;transform:scale(1.04)}
+#top::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 55% at 50% 42%,rgba(6,8,11,.05),rgba(6,8,11,.6) 72%),linear-gradient(180deg,rgba(6,8,11,.35),rgba(6,8,11,0) 30%,rgba(6,8,11,.92))}
+#top .in{position:relative;z-index:1;max-width:900px}
+#top .logo{width:min(760px,92vw);margin:0 auto;filter:drop-shadow(0 6px 26px rgba(0,0,0,.7))}
+#top p{font-family:"Gowun Batang",serif;font-size:clamp(18px,2.2vw,24px);margin:18px 0 30px;text-shadow:0 2px 12px #000}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid #ffffff55;background:#0b0f14aa;color:var(--light);text-decoration:none;font-weight:700;backdrop-filter:blur(4px)}
+.btn.main{background:var(--light);color:#11151b;border-color:var(--light);box-shadow:0 0 28px #f4f0e655}
+.btn:hover{transform:translateY(-1px)}
+#top .facts{display:grid;grid-template-columns:repeat(4,auto);gap:16px clamp(18px,4vw,44px);justify-content:center;margin-top:42px;font-size:14px;color:#d8dde4}
+#top .facts b{display:block;font-family:"Gowun Batang",serif;font-size:clamp(24px,3vw,32px);color:var(--light)}
+@media(max-width:600px){#top .facts{grid-template-columns:repeat(2,auto)}}
+</style>
+<header id="top"><div class="bgi"></div><div class="in">
+<h1><img class="logo" src="img/logo.webp" alt="LETHE 내려간 기억은 올라오지 않는다" width="1200" height="403"></h1>
+<p>깊이 내려갈수록 경이롭고, 올라오면 잊는다.</p>
+<div class="cta"><a class="btn main" id="crackLink" href="https://crack.wrtn.ai/">크랙에서 하강하기</a><button class="btn" id="wtopen" type="button">프롤로그 웹툰 보기</button></div>
+<div class="facts"><div><b>측량 불가</b>대우물의 깊이</div><div><b>7층</b>층마다 다른 유예</div><div><b>17명</b>하강자와 심층민</div><div><b id="lampN">1,247개</b>오늘 길드 홀 벽의 꺼진 등</div></div>
+</div></header>
+
+<style>
+#prologue{background:linear-gradient(180deg,#06080b,#1b1712 18%,var(--paper) 46%);color:var(--ink)}
+#prologue .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+#prologue h2{color:var(--ink)}
+#prologue .lead{color:var(--ink2);margin:20px 0 26px}
+#prologue .btn{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.strip button{flex:0 0 46%;scroll-snap-align:start;border:0;padding:0;background:none;border-radius:8px;overflow:hidden;box-shadow:0 10px 30px #2b211833}
+.strip img{aspect-ratio:3/4;object-fit:cover;width:100%}
+@media(max-width:760px){#prologue .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="prologue"><div class="wrap grid">
+<div>
+<h2>그날, 흰 등을 받았다.</h2>
+<p class="lead">에델의 아침은 쇠 냄새로 시작한다. 길드 홀 벽엔 돌아오지 못한 하강자들의 꺼진 등불이 걸려 있고, 오늘 그 홀에서 한 남자가 자기를 기다리던 사람을 알아보지 못했다. 사람들은 고개를 저으며 말했다. 우물에 바쳤구나.</p>
+<button class="btn" type="button" data-wt="1">1화 「흰 등」 펼치기</button>
+</div>
+<div class="strip" id="wtstrip"></div>
+</div></section>
+
+<style>
+#map{background:linear-gradient(180deg,var(--paper),var(--paper2));color:var(--ink)}
+#map h2{color:var(--ink)}
+#map .lead{color:var(--ink2);margin:14px 0 30px}
+#map .grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(22px,4vw,52px);align-items:start}
+.chart{position:relative;border-radius:6px;overflow:hidden;box-shadow:0 18px 50px #2b211855}
+.chart .hot{position:absolute;left:1.5%;width:77%;border:0;background:transparent;border-radius:30px/12px;transition:background .2s,box-shadow .2s}
+.chart .hot:hover,.chart .hot.on{background:#f4f0e622;box-shadow:inset 0 0 0 2px #f4f0e6cc,0 0 30px #f4f0e666}
+.ruler{position:absolute;left:0;top:0;bottom:0;width:100%;pointer-events:none}
+.ruler span{position:absolute;left:3%;font:700 12px/1 "Noto Sans KR";color:#2b2118;background:#e9dfc8e6;padding:3px 6px;border-radius:4px;transform:translateY(-50%);white-space:nowrap}
+.panel{position:sticky;top:76px;background:#f6efdf;border:1px solid #2b211826;border-radius:10px;overflow:hidden}
+.panel .ph{aspect-ratio:16/9;background:#1b1712 center/cover;position:relative}
+.panel .ph .tag{position:absolute;left:14px;bottom:12px;background:#0b0f14cc;color:var(--light);font-size:13px;padding:5px 10px;border-radius:6px}
+.panel .pb{padding:22px clamp(18px,3vw,28px) 26px}
+.panel h3{font-size:clamp(24px,3vw,32px)}
+.panel .depth{color:var(--ink2);font-size:14px;margin-top:4px}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}
+.nums div{background:#2b21180d;border-radius:8px;padding:10px 12px;font-size:13px;color:var(--ink2)}
+.nums b{display:block;font-family:"Gowun Batang",serif;font-size:20px;color:var(--ink)}
+.panel p{margin:0 0 14px;font-family:"Gowun Batang",serif}
+.who,.crs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.who button{display:flex;align-items:center;gap:8px;border:1px solid #2b211833;background:#fff8;border-radius:999px;padding:4px 12px 4px 4px;color:var(--ink);font-size:14px;min-height:44px}
+.who img{width:36px;height:36px;border-radius:50%;object-fit:cover}
+.crs figure{margin:0;width:calc(33.3% - 6px);font-size:12.5px;color:var(--ink2)}
+.crs img{aspect-ratio:3/2;object-fit:cover;border-radius:6px;margin-bottom:4px}
+.lab{font-size:13px;font-weight:700;color:var(--ink2);margin-top:16px}
+@media(max-width:820px){#map .grid{grid-template-columns:minmax(0,1fr)}.panel{position:static}}
+</style>
+<section class="band" id="map"><div class="wrap">
+<h2>베스나의 측량도</h2>
+<p class="lead">붉은 등 지도꾼 베스나가 수십 번 오르내리며 그린 단면도. 층을 누르면 그곳의 유예와 길, 사는 사람, 마주칠 것들이 펼쳐진다. 지도 구석엔 늘 빈 칸이 하나 있다.</p>
+<div class="grid">
+<div class="chart" id="chart"><img src="img/map.webp" alt="대우물 일곱 층의 단면도" width="899" height="1536"><div class="ruler" id="ruler"></div></div>
+<div class="panel" id="panel" aria-live="polite"></div>
+</div>
+</div></section>
+
+<style>
+#rule{background:linear-gradient(180deg,var(--paper2),#3a3a3c 10%,#141a20 34%,var(--d1))}
+#rule .hero{border-radius:10px;overflow:hidden;position:relative;margin:34px 0 40px}
+#rule .hero img{width:100%;aspect-ratio:16/8;object-fit:cover;object-position:center 0}
+#rule .hero q{position:absolute;left:0;right:0;bottom:0;padding:60px 6% 26px;background:linear-gradient(transparent,#06080bdd);font-family:"Gowun Batang",serif;font-size:clamp(19px,2.6vw,30px);quotes:none}
+#rule .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.gh{border-radius:8px;margin-top:20px}
+.bars{display:grid;gap:10px;margin-top:16px}
+.bars .r{display:grid;grid-template-columns:3.2em minmax(0,1fr) 4.6em;align-items:center;gap:12px;font-size:14px}
+.bars .t{height:12px;background:#ffffff12;border-radius:6px;overflow:hidden}
+.bars .t i{display:block;height:100%;background:linear-gradient(90deg,#f4f0e6,#8fe3e6);border-radius:6px}
+.bars .r b{text-align:right;font-family:"Gowun Batang",serif}
+.note{color:var(--mute);font-size:14px;margin-top:14px}
+.demo{background:var(--d2);border:1px solid var(--line);border-radius:12px;padding:clamp(18px,3vw,28px)}
+.demo h3{font-size:22px}
+.demo label{display:block;margin:16px 0 6px;font-size:14px;color:var(--mute)}
+.demo input[type=range]{width:100%;accent-color:#8fe3e6;height:44px}
+.demo .stay{font-family:"Gowun Batang",serif;font-size:20px}
+.mem{list-style:none;padding:0;margin:16px 0;display:grid;gap:8px}
+.mem li{display:flex;gap:10px;align-items:baseline;padding:10px 14px;border-radius:8px;background:#8fe3e614;border:1px solid #8fe3e644;transition:all .8s}
+.mem li .k{color:var(--mem);font-size:18px;flex:none}
+.mem li.gone{background:#ffffff06;border-color:#ffffff14;color:var(--mute)}
+.mem li.gone .k{color:#c9c9c9}
+.mem li .e{display:none;font-size:13.5px;color:#d7c6f0}
+.mem li.gone .e{display:inline}.mem li.gone .s{text-decoration:line-through;opacity:.45}
+.demo .row{display:flex;gap:10px;flex-wrap:wrap}
+.demo button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #ffffff44;background:transparent;color:var(--light)}
+.demo button.go{background:var(--light);color:#11151b;border-color:var(--light);font-weight:700}
+.out{margin-top:14px;min-height:3.6em;font-family:"Gowun Batang",serif;font-size:15px;color:#e6dff2}
+@media(max-width:820px){#rule .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="rule"><div class="wrap">
+<h2>기억 법칙</h2>
+<div class="hero"><img src="img/rule.webp" alt="물 위로 뻗은 손에서 빛나는 조각이 흩어진다" width="1216" height="832"><q>기억은 그것이 생긴 층에 묶인다.</q></div>
+<div class="grid">
+<div>
+<p class="lead">층마다 머물 수 있는 시간, 유예가 있다. 그 층에 머문 시간이 유예를 넘긴 채 위로 경계막을 넘으면, 그 층에서 생긴 기억은 전부 그 층에 남는다. 말로는 기억나지 않는다. 이유 모를 감정만 남는다.</p>
+<img class="gh" src="img/grace_h.webp" alt="유예 · 지나온 층의 남은 시간" width="1536" height="640" loading="lazy">
+<div class="bars" id="bars"></div>
+<p class="note">대략 2층 2박, 3~4층 1박까지가 안전해요. 5층에선 잠들 수 없고, 6층은 들어서는 순간 유예가 끝나요. 오를 땐 경계막이 기억을 붙잡아 길이 두 배로 걸려요.</p>
+</div>
+<div class="demo">
+<h3>2층에서 보낸 며칠</h3>
+<label for="stay">2층 체류 <span class="stay" id="stayv">2일 0시간</span> / 유예 3일</label>
+<input id="stay" type="range" min="0" max="120" step="2" value="48">
+<ul class="mem" id="mem"></ul>
+<div class="row"><button class="go" id="cross" type="button">위로 경계막을 넘는다</button><button id="reset" type="button">다시 내려가기</button></div>
+<div class="out" id="out"></div>
+</div>
+</div>
+</div></section>
+
+<style>
+#lantern{background:var(--d1)}
+#lantern .pic{position:relative;margin-top:30px;border-radius:10px;overflow:hidden}
+#lantern .pic img{width:100%;aspect-ratio:2/1;object-fit:cover;object-position:center 30%}
+#lantern .names{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(8px,1.6vw,18px);margin-top:18px}
+#lantern .names div{border-top:2px solid var(--c);padding-top:10px}
+#lantern .names b{font-family:"Gowun Batang",serif;font-size:clamp(18px,2vw,22px);display:block;color:var(--c)}
+#lantern .names span{display:block;font-size:13.5px;color:var(--mute)}
+#lantern .names em{display:block;font-style:normal;font-size:13.5px;margin-top:6px}
+@media(max-width:700px){#lantern .names{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+</style>
+<section class="band" id="lantern"><div class="wrap">
+<h2>등불은 내려갈 수 있는 깊이다</h2>
+<p class="lead" style="color:var(--mute);margin-top:14px">하강자의 계급은 손에 든 등불 색으로 정해진다. 허가보다 깊이 내려가면 등불을 빼앗긴다. 단속은 승강기와 2층 신고소, 유물을 팔 때뿐이지만.</p>
+<div class="pic"><img src="img/lanterns.webp" alt="흰 등, 푸른 등, 붉은 등, 검은 등, 꺼진 등이 나란히 놓여 있다" width="1536" height="1024"></div>
+<div class="names" id="lnames"></div>
+</div></section>
+
+<style>
+#people{background:linear-gradient(180deg,var(--d1),#0c1015)}
+#people .lead{color:var(--mute);margin-top:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(170px,46%),1fr));gap:clamp(10px,1.6vw,18px);margin-top:34px}
+.card{border:0;padding:0;background:var(--d2);border-radius:10px;overflow:hidden;text-align:left;color:var(--light);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 34px #000a,0 0 0 1px #f4f0e644}
+.card img{aspect-ratio:4/5;object-fit:cover;object-position:center 18%;width:100%}
+.card .t{padding:12px 14px 16px}
+.card b{font-family:"Gowun Batang",serif;font-size:20px;display:block}
+.card span{font-size:13px;color:var(--mute);display:block}
+.card q{display:block;margin-top:8px;font-family:"Gowun Batang",serif;font-size:14px;color:#e3e6ea;quotes:none}
+.grp{grid-column:1/-1;font-family:"Gowun Batang",serif;font-size:19px;color:var(--mute);margin-top:12px;border-bottom:1px solid var(--line);padding-bottom:8px}
+</style>
+<section class="band" id="people"><div class="wrap">
+<h2>하강자 명부</h2>
+<p class="lead">당신이 잊어도 그들은 기억하고, 그들이 잊어도 마음은 남는다. 이름을 누르면 표정을 넘겨 볼 수 있다.</p>
+<div class="cards" id="cards"></div>
+</div></section>
+
+<style>
+#creature{background:linear-gradient(180deg,#0c1015,#080a0e)}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin:30px 0 22px;padding-bottom:4px}
+.tabs button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute)}
+.tabs button.on{background:var(--light);color:#11151b;border-color:var(--light);font-weight:700}
+.crgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.8vw,20px)}
+.crgrid figure{margin:0;background:var(--d2);border-radius:10px;overflow:hidden}
+.crgrid img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.crgrid figcaption{padding:12px 14px 16px}
+.crgrid b{font-family:"Gowun Batang",serif;font-size:19px}
+.crgrid b small{font-size:12px;color:#e8cf8a;margin-left:6px;font-family:"Noto Sans KR"}
+.crgrid span{display:block;font-size:14px;color:var(--mute);margin-top:4px}
+@media(max-width:700px){.crgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="creature"><div class="wrap">
+<h2>크리처 도감</h2>
+<p class="lead" style="color:var(--mute);margin-top:14px">크리처는 위로 오르며 사람이 흘린 기억을 먹는다. 그래서 곧 잊을 사람에게 몰린다. ★는 그 층의 주인. 피하고 살아남는 게 기본이다.</p>
+<div class="tabs" id="crtabs" role="tablist"></div>
+<div class="crgrid" id="crgrid"></div>
+</div></section>
+
+<style>
+#ledger{background:#06080b;padding-bottom:clamp(70px,10vw,130px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+#ledger .top{border-radius:10px;overflow:hidden;margin:0 0 36px}
+#ledger .top img{width:100%}
+#ledger .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.info{background:#0e1318;border:1px solid var(--line);border-radius:10px;padding:18px 20px;font:14.5px/1.9 "Noto Sans KR";white-space:pre-wrap;color:#dfe4ea}
+.keys{display:grid;gap:10px;margin-top:6px}
+.keys div{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:12px;font-size:14.5px}
+.keys b{font-family:"Gowun Batang",serif;color:var(--light)}
+.keys span{color:var(--mute)}
+.sc{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.sc span{border:1px solid var(--line);border-radius:6px;padding:6px 10px;font-size:14px}
+.sc span b{color:var(--mem);margin-right:6px}
+.end{text-align:center;margin-top:clamp(60px,9vw,110px)}
+.end h3{font-size:clamp(26px,3.6vw,40px);margin-bottom:22px}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:13.5px;text-align:center;padding:26px 16px 40px;background:#06080b}
+@media(max-width:820px){#ledger .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="ledger"><div class="wrap">
+<h2 class="sr">기억 장부</h2>
+<div class="top"><img src="img/ledger_h.webp" alt="기억 장부 · 잊은 것은 잔향으로 남는다" width="1536" height="640"></div>
+<div class="grid">
+<div>
+<p class="lead" style="color:var(--mute);margin:0 0 18px">당신과 그들 사이의 중요한 일은 기억 조각 ◆로 장부에 남는다. 유예를 넘긴 채 올라오면 그 층의 ◆는 잔향 ◇이 된다. 그들이 당신을 잊어도 끌림은 남고, 당신이 잊은 과거를 그들만 기억하는 날이 온다.</p>
+<div class="keys">
+<div><b>◆ 조각</b><span>첫 만남·구출·약속·고백·다툼·비밀. 생긴 층이 함께 적힌다</span></div>
+<div><b>◇ 잔향</b><span>말로는 기억 못 하는 감정. 이유 모를 반가움, 낯선 서운함</span></div>
+<div><b>관계</b><span>🔒 경계 → 😐 무관심 → ☺️ 호의 → 😳 끌림 → 💗 신뢰 → 💕 연모 → 💍 맹세</span></div>
+<div><b>💀 사망</b><span>깊은 곳에선 누구든 죽을 수 있다. 그 등불은 꺼진 등이 되어 길드 홀 벽에 걸린다</span></div>
+<div><b>《유물》</b><span>쓰면 ●가 닳고, 자기 기억을 바쳐야 채워진다</span></div>
+</div>
+<div class="sc"><span><b>/장부</b>모든 기억 열람</span><span><b>/유예</b>남은 시간</span><span><b>/상태</b>상태창 복구</span><span><b>/요약</b>지금까지</span><span><b>/품쪽지</b>잊기 싫은 것 적기</span></div>
+</div>
+<div>
+<div class="lab" style="color:var(--mute);margin:0 0 8px">상태창 예시 · 2층 이틀째</div>
+<div class="info">[🕯T42|3일차 21:10(+20분)|📍2층 뿌리 둥지]
+⏳1층 1:00/7일·2층 2일 10:10/3일
+🏮흰 등(2층까지)｜💰14은화｜《빛바랜 나침반》중물●●●○
+🧠당신◆3◇0
+━━
+엘라😐(😐)◆2층1◇1｜미루☺️(☺️)◆2층2
+사하😳(☺️)◆2층2
+💭사하｜"이번엔 잊지 마. 잊어도… 냄새는 남겨 줄게."</div>
+</div>
+</div>
+<div class="end"><h3>당신의 유물은 무엇인가.</h3><div class="cta"><a class="btn main" id="crackLink2" href="https://crack.wrtn.ai/">크랙에서 하강하기</a></div></div>
+</div></section>
+<footer>LETHE：내려간 기억은 올라오지 않는다 · 크랙 스토리 · 루시로</footer>
+
+<style>
+.ov{position:fixed;inset:0;z-index:50;background:#06080bf2;display:none}
+.ov.on{display:block}
+.ov .x{position:fixed;top:12px;right:12px;z-index:2;width:48px;height:48px;border-radius:50%;border:1px solid #ffffff44;background:#0b0f14;color:var(--light);font-size:22px}
+#wt .scroll{height:100%;overflow-y:auto}
+#wt .scroll img{width:min(800px,100%);margin:0 auto}
+#md .box{position:absolute;inset:clamp(0px,4vh,40px) clamp(0px,4vw,40px);max-width:1100px;margin:0 auto;background:var(--d1);border:1px solid var(--line);border-radius:12px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);overflow:hidden}
+#md .big{position:relative;background:#000}
+#md .big img{width:100%;height:100%;object-fit:contain}
+#md .big .nv{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:#0b0f14cc;color:#fff;font-size:20px}
+#md .big .pv{left:10px}#md .big .nx{right:10px}
+#md .side{padding:24px clamp(18px,3vw,30px);overflow-y:auto}
+#md h3{font-size:30px}
+#md .role{color:var(--mute);font-size:14px;margin:4px 0 14px}
+#md .side p{font-family:"Gowun Batang",serif;margin:0 0 10px}
+#md .side q{display:block;font-family:"Gowun Batang",serif;font-size:18px;margin:6px 0 16px;quotes:none;color:#fff}
+#md .elab{font-size:13px;color:var(--mem);margin:14px 0 8px}
+#md .th{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:6px}
+#md .th button{border:0;padding:0;background:none;border-radius:6px;overflow:hidden;position:relative;outline-offset:1px}
+#md .th button.on{box-shadow:0 0 0 2px var(--light)}
+#md .th img{aspect-ratio:1;object-fit:cover}
+#md .th span{position:absolute;left:0;right:0;bottom:0;font-size:11px;background:#000a;color:#fff;text-align:center;line-height:1.6}
+@media(max-width:820px){#md .box{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);inset:0;border-radius:0}#md .big img{max-height:52vh}}
+</style>
+<div class="ov" id="wt" role="dialog" aria-label="프롤로그 웹툰"><button class="x" id="wtclose" type="button" aria-label="닫기">✕</button><div class="scroll" id="wtimgs"></div></div>
+<div class="ov" id="md" role="dialog" aria-label="인물 정보"><button class="x" id="mdclose" type="button" aria-label="닫기">✕</button><div class="box"><div class="big"><img id="mdimg" alt=""><button class="nv pv" id="pv" type="button" aria-label="이전 표정">‹</button><button class="nv nx" id="nx" type="button" aria-label="다음 표정">›</button></div><div class="side" id="mdside"></div></div></div>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const CRACK_URL='https://crack.wrtn.ai/'; // 작품 주소가 나오면 여기만 바꾸면 돼요
+$('crackLink').href=$('crackLink2').href=CRACK_URL;
+
+// ── 인물
+const EX18=['통상','웃음','화남','당황','슬픔','놀람','진지','경이','공포','패닉','부상','지킴','안도','유물','휴식','망각','기억 회복','애정'];
+const EX10=['통상','웃음','화남','놀람','진지','긴장','부상','전투','슬픔','망각'];
+const EXQ=['통상','낭독','손짓','내려다봄','그림자','기록','인사','동요','기억','소멸'];
+const P=[
+ {c:'A',n:'엘라',a:28,r:'검은 등 교관 · 동행',q:'묻지 마. 보고 배워.',d:["말수가 적고 무뚝뚝하지만, 견습이 묶은 매듭은 꼭 한 번 풀어서 다시 묶어 준다. 다정함을 말 대신 손으로 보여 주는 사람이다.","왼손에 은반지를 끼고 있는데, 누구와 나눠 낀 것인지 기억하지 못한다. 생각에 잠기면 엄지로 반지를 돌리고, 4층 이야기가 나오면 말수가 더 줄어든다."],g:'에델'},
+ {c:'B',n:'미루',a:21,r:'흰 등 견습 동기 · 동행',q:'우와 잠깐! 이거 적어야 돼!',d:["키 148cm. 몸만 한 배낭을 메고, 할머니에게 물려받은 커다란 남색 코트를 입고 다닌다. 겁이 많지만 호기심이 늘 한발 앞선다.","보고 들은 것을 전부 일기에 적는다. 다만 가끔은 실제로 있었던 일 대신, 그랬으면 좋았을 일을 슬쩍 섞어 쓴다."],g:'에델'},
+ {c:'C',n:'노아',a:26,r:'에델 감정소의 감정사',q:'흐음… 이 아이, 울고 있네요. 손님도요?',d:["외알 안경을 쓰고 장갑은 한쪽만 낀다. 남의 기억을 너무 오래 만져 온 탓에 왼손 끝이 조금씩 수정으로 변하고 있다.","유물을 \"이 아이\"라고 부른다. 손님 놀리는 걸 좋아하지만, 막상 누가 가까이 다가오면 먼저 뒤로 물러선다."],g:'에델'},
+ {c:'D',n:'렌카',a:25,r:'밀하강 브로커 · 등불 박탈',q:'싸게 해 줄게. 대신 나 본 적 없는 거다?',d:["등불을 빼앗긴 뒤로 빈 등불 틀만 들고 3층 뒷길을 오가는 밀하강 브로커. 셈이 빠르고 능글맞지만, 우는 사람 앞에서는 발이 멈춘다.","기억을 사고팔아 돈을 모은다. 왼팔에 새긴 눈금 문신은 아직 갚지 못한 빚의 개수다."],g:'3층'},
+ {c:'E',n:'유리엘',a:27,r:'길드장의 검 · 붉은 등',q:'명령입니다. 비켜 주십시오.',d:["진홍색 장교복에 장검을 찬 길드장의 검. 원칙과 충성이 전부인 사람이라, 내려온 명령이 없을 때 오히려 가장 불안해 보인다.","칭찬을 들으면 몸이 굳는다. 단것을 좋아하지만 남들 앞에서는 절대 먹지 않는다."],g:'에델'},
+ {c:'F',n:'베스나',a:31,r:'지도꾼 · 붉은 등',q:'잠깐잠깐! 움직이지 마, 처음 보는 거야!',d:["흰 베일에 여우 반가면, 붉은 장궁을 멘 지도꾼. 측량 화살을 쏘아 길과 깊이를 표시하며 3층에서 5층 사이를 떠돈다.","이 일을 하며 수십 번 기억을 잃었다. 그래서 그녀의 지도에는 분명 자기 글씨인데 쓴 기억이 없는 메모가 가득하다. 수많은 길을 그려 왔지만, 정작 고향으로 가는 길은 어디에도 없다."],g:'3~5층'},
+ {c:'G',n:'이우',a:23,r:'3층 포자 마을 심층민',q:'하늘은 천장보다 높아요? 얼마나요?',d:["키 146cm. 귀 뒤에서 빛나는 주름이 있다. 해를 한 번도 본 적이 없어서, 강한 빛을 보면 눈물이 멈추지 않는다.","위에서 온 사람만 보면 하늘 이야기를 조르고, 들은 것을 버섯 기둥에 새겨 둔다. 위로 올라가는 순간 그 모든 걸 잊게 된다는 것도 알고 있다."],g:'3층'},
+ {c:'H',n:'카샤',a:29,r:'4층 갈비뼈 마을 정착자',q:'와, 사람이다! 위에서 왔어?',d:["거대한 짐승의 두개골을 투구처럼 쓰고, 피부 곳곳에 뼈 갑판이 돋아 있다. 웃음도 말도 많지만, 그 밑에 외로움을 숨기고 있다.","하루가 지날 때마다 갈비뼈 벽에 금을 하나씩 긋는다. 누군가와의 약속 때문에 4층에 남았고, 그사이 조금씩 사람이 아닌 것이 되어 가고 있다."],g:'4층'},
+ {c:'I',n:'시안',a:24,r:'5층 종지기',q:'…종이 울리면, 내일이 와요.',d:["발목까지 내려오는 분홍 머리는 종이 울릴 때만 자란다. 머리카락의 길이가 곧 그녀가 들어 온 종소리의 수다.","시간이 멈춘 협곡에서 매일 같은 오늘을 산다. 종탑 벽에는 아직 오지 않은 내일의 날짜를 적은 달력이 수십 장 붙어 있다."],g:'5층'},
+ {c:'J',n:'닉스',a:22,r:'6층 토박이',q:'네 이름 줘. 아니, 그냥 불러 줘.',d:["키 143cm. 머리카락은 늘 위로 떠 있고, 우산은 거꾸로 들고 다닌다. 똑바로 선 땅에서는 오히려 멀미를 한다.","6층을 떠난 사람들은 아무도 그녀를 기억하지 못한다. 그래서 길 잃은 사람을 도와주고, 그 사람의 이름을 쪽지에 적어 손목에 묶어 모은다."],g:'6층'},
+ {c:'K',n:'사하',a:24,r:'2층 뿌리 둥지의 수인',q:'흐응… 너, 아는 냄새 나. 누구더라.',d:["자칼여우 귀와 커다란 흰 꼬리를 가진 수인. 귀에 단 방울이 걸을 때마다 울린다. 얼굴과 이름은 잘 못 외우는 대신, 냄새로 사람을 기억한다.","자기를 잊고 돌아와 처음 보는 사람처럼 인사하는 이들을 수없이 겪었다. 그래서 마음에 드는 상대에게는 꼬리를 감아 자기 냄새를 묻혀 둔다."],g:'2층'},
+ {c:'L',n:'바르토',a:46,r:'에델 길드장 · 검은 등',q:'우물은 공평합니다. 잊음도, 보상도.',d:["은회색 머리를 넘겨 빗고 모노클을 쓴 에델의 길드장. 견습들의 이름을 하나도 빠짐없이 외우고, 숙소 난방이 고장 나면 아무도 모르게 고쳐 둔다.","젊은 시절 5층에서 아내의 얼굴을 잊었다. 늘 지니고 다니는 초상 로켓의 얼굴 칸은 비어 있다."],g:'에델',hide:[10]},
+ {c:'M',n:'오른',a:'70대',r:'은둔한 검은 등',q:'…손.',d:["2m가 넘는 거구에 흰 수염. 가장자리 산책로 끝의 오두막에 혼자 산다. 머릿속은 텅 비었지만, 손은 모든 걸 기억한다.","길드 홀 벽에 걸린 꺼진 등 가운데 자기 이름이 적힌 것을 보고도 \"이 사람이 누구더라\" 하고 묻는다."],g:'에델'},
+ {c:'N',n:'라스',a:22,r:'흰 등 라이벌 견습',q:'흰 등끼리 같은 줄 세우지 마.',d:["몰락해 가는 귀족 가문의 막내. 꺼진 등이 되어 버린 형의 등불을 찾으려고 우물에 내려왔다.","돈으로 산 유물 말고는 내세울 실력이 없다는 게 콤플렉스다. 미루와는 만나기만 하면 싸우지만, 위기가 닥치면 누구보다 먼저 뛰어든다."],g:'에델~2층'},
+ {c:'O',n:'브람',a:56,r:'떠돌이 낚시꾼 · 등불 없음',q:'오, 재밌겠는데. 계속해 봐.',d:["삿갓에 누더기 코트, 등뼈로 만든 낚싯대를 든 떠돌이 낚시꾼. 우물에서 가장 강한 사람이라는 소문이 따라다닌다.","자기가 몇 번이나 기억을 잃었는지 세지 않는다. 코트에 기운 천 조각은 층마다 하나씩인데, 왜 기웠는지는 하나도 기억나지 않는다."],g:'어디에나'},
+ {c:'P',n:'탄',a:35,r:'4층 갈비뼈 부족 사냥꾼',q:'잊는 자. 여긴 너희 땅 아니다.',d:["뼈로 만든 반가면을 쓰고 뼈 창을 든 4층 갈비뼈 부족의 사냥꾼. 거인을 신처럼 모시며, 위에서 내려온 사람들을 '잊는 자'라고 부른다.","의심이 많고 말이 짧다. 하지만 한번 믿은 사람과는 끝까지 간다. 마을에 들어오는 손님에게는 반드시 신발을 벗게 한다."],g:'4층'},
+ {c:'Q',n:'기록관',a:'—',r:'6층 서고의 그림자',q:'그대는 무엇을 잊었는가. 말하라. 나는 적는다.',d:["6층 서고에 사는 그림자. 잊힌 이름과 사건을 끝없이 받아 적으며, 묻는 말에만 대답한다.","대답의 값은 \"그대가 잊은 것 하나\". 잊은 것이 없다면, 앞으로 잊어도 괜찮을 것 하나를 받아 적는다."],g:'6층'}
+];
+const exOf=p=>p.c==='Q'?EXQ:('LMNOP'.includes(p.c)?EX10:EX18);
+const exLab=(p,i)=>{let l=exOf(p)[i-1];if(i===16){l={G:'하늘',H:'재회',I:'노래',J:'거꾸로'}[p.c]||l}if(p.c==='K'&&i===14)l='냄새';if(p.c==='O'&&i===6)l='여유';if(p.c==='P'&&i===10)l='인정';return l};
+const img=(c,i)=>`img/c/${c}/${i}.webp`;
+$('cards').innerHTML=[['여성 하강자와 심층민','ABCDEFGHIJK'],['남성 하강자와 그 밖의 존재','LMNOPQ']].map(([t,s])=>`<div class="grp">${t}</div>`+P.filter(p=>s.includes(p.c)).map(p=>`<button class="card" type="button" data-p="${p.c}"><img src="${img(p.c,1)}" alt="${p.n}" loading="lazy" width="560" height="560"><div class="t"><b>${p.n}</b><span>${p.a}${typeof p.a==='number'?'세':''} · ${p.r}</span><q>"${p.q}"</q></div></button>`).join('')).join('');
+
+let cur=null,ci=1;
+const list=p=>exOf(p).map((_,i)=>i+1).filter(i=>!(p.hide||[]).includes(i));
+function openP(c){cur=P.find(p=>p.c===c);ci=1;$('mdside').innerHTML=`<h3>${cur.n}</h3><div class="role">${cur.a}${typeof cur.a==='number'?'세':''} · ${cur.r} · 거처 ${cur.g}</div><q>"${cur.q}"</q>${cur.d.map(x=>`<p>${x}</p>`).join('')}<div class="elab">표정 ${list(cur).length}장</div><div class="th">${list(cur).map(i=>`<button type="button" data-i="${i}" aria-label="${exLab(cur,i)}"><img src="${img(cur.c,i)}" alt="" loading="lazy" width="560" height="560"><span>${exLab(cur,i)}</span></button>`).join('')}</div>`;show();$('md').classList.add('on');document.body.style.overflow='hidden';$('mdclose').focus()}
+function show(){$('mdimg').src=img(cur.c,ci);$('mdimg').alt=cur.n+' '+exLab(cur,ci);document.querySelectorAll('#md .th button').forEach(b=>b.classList.toggle('on',+b.dataset.i===ci))}
+function step(d){const L=list(cur);ci=L[(L.indexOf(ci)+d+L.length)%L.length];show()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b)openP(b.dataset.p);const t=e.target.closest('#md .th button');if(t){ci=+t.dataset.i;show()}});
+$('pv').onclick=()=>step(-1);$('nx').onclick=()=>step(1);
+const closeAll=()=>{document.querySelectorAll('.ov').forEach(o=>o.classList.remove('on'));document.body.style.overflow=''};
+$('mdclose').onclick=closeAll;$('wtclose').onclick=closeAll;
+addEventListener('keydown',e=>{if(e.key==='Escape')closeAll();if($('md').classList.contains('on')){if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)}});
+
+// ── 웹툰
+const WT=17;
+const WH=[2190,807,2125,2199,1334,1394,2306,2367,1409,2162,1457,1429,1519,2360,1852,2111,2207];
+$('wtimgs').innerHTML=Array.from({length:WT},(_,i)=>`<img data-src="img/wt/${i+1}.webp" alt="프롤로그 웹툰 ${i+1}" width="800" style="aspect-ratio:800/${WH[i]}">`).join('');
+$('wtstrip').innerHTML=[2,5,8,12].map(i=>`<button type="button" data-wt="${i}" aria-label="웹툰 ${i}번 조각부터 보기"><img src="img/wt/${i}.webp" alt="" loading="lazy"></button>`).join('');
+function openWT(n){$('wtimgs').querySelectorAll('img[data-src]').forEach(m=>{m.src=m.dataset.src;m.removeAttribute('data-src')});$('wt').classList.add('on');document.body.style.overflow='hidden';const el=$('wtimgs').children[n-1];$('wtimgs').scrollTop=0;if(n>1)el.scrollIntoView();$('wtclose').focus()}
+$('wtopen').onclick=()=>openWT(1);
+document.addEventListener('click',e=>{const b=e.target.closest('[data-wt]');if(b)openWT(+b.dataset.wt)});
+
+// ── 측량도
+const CR={1:['바람목자','떼가 지나가면 고개를 숙이고 기다린다. 1층 사람들은 신처럼 여긴다',1],2:['솜머리','수줍은 풀 정령. 잃어버린 물건을 주워 몰래 돌려준다'],3:['돌무지','무릎 높이 조약돌 무더기. 떼로 다니며 반짝이는 걸 훔친다'],4:['매듭무녀','거미줄에 사라진 하강자의 배낭이 걸려 있다. 손대지 말 것'],5:['열매뱀','눈과 오래 마주치면 내려온 이유를 잊는다'],6:['정원사','흥얼거림이 들리면 멈춰 서야 지나간다',1],7:['균가오리','머리 위를 지나가면 포자 비가 내린다'],8:['포자순례자','등불을 들고 아래로만 걷는다'],9:['걷는 첨탑','종이 멎으면 3층이 숨죽인다',1],10:['척추행렬','정해진 선로만 돈다. 선로에 서지 말 것'],11:['피등롱','상처 냄새를 따라와 피와 그날 기억을 마신다'],12:['거인의 눈','뜨면 4층이 붉어지고 모두 멈춘다',1],13:['시계꽃','곁에선 시간이 멈춘다. 눈이 감길 때 지나간다'],14:['종머리','울리면 몇 초가 사라진다'],15:['태엽 용','등에 꽂힌 거대한 태엽 열쇠가 천천히 돈다. 열쇠가 한 바퀴 돌 때마다 멈춘 협곡의 시간이 조금씩 감긴다. 태엽 소리가 가까워지면 숨을 죽이고 움직이지 말 것',1],16:['검은우산떼','떨어지는 것을 끌어당긴다'],17:['낙하자','뻗은 손을 잡으면 같이 떨어진다'],18:['시장','거꾸로 선 거리를 걷는 거대한 그림자. 지나간 자리의 사람들은 자기 이름을 잃는다. 누가 이름을 불러도 대답하지 말 것',1],19:['기억해파리','닿으면 남의 기억이 스민다'],20:['등불아귀','수면에 뜬 검은 등이 미끼'],21:['망각고래','숨결에 모두 무언가를 잊는다',1],22:['쪽지떼','버려진 품쪽지가 모인 얼굴. 어느 층에나 있다']};
+const L=[
+ {k:0,n:'에델',s:'우물 가장자리 도시',d:'0m',y:[0,11.5],g:'—',w:'승강기로 2층 기지까지 2시간',bg:'edel',p:'길드가 유물 거래를 독점하는 도시. 하강자는 기억할 것을 품쪽지에 적고, 잊고 돌아온 이에겐 "우물에 바쳤구나"라고 인사한다. 이곳에서 생긴 기억은 잊히지 않는다.',who:'ABCELMN',cr:[]},
+ {k:1,n:'1층 바람 초원',s:'끝없는 은록색 초원',d:'0 ~ 1,200m',y:[11.5,20.5],g:'7일',w:'승강기 절반 1시간 · 걸으면 반나절',bg:'l1',p:'우물의 현관. 바람이 초원을 쓸고 지나가면 거대한 목자들이 고개를 숙인다. 크리처는 대체로 온순하다.',who:'O',cr:[1,2,3]},
+ {k:2,n:'2층 매달린 정원',s:'거대 뿌리에 매달린 정원',d:'~ 2,600m',y:[20.5,33.2],g:'3일',w:'승강기 도착점 2층 기지 · 3층 경계막 10분 위',bg:'base',p:'흰 등이 허가받은 가장 깊은 곳. 승강기가 닿는 2층 기지와 신고소가 있고, 뿌리 둥지엔 냄새로 사람을 기억하는 수인이 산다.',who:'KN',cr:[4,5,6]},
+ {k:3,n:'3층 포자 대성당',s:'버섯 기둥 숲, 빛나는 포자 눈',d:'~ 4,500m',y:[33.2,45.9],g:'1일 반',w:'낙하 다리 3시간 · 오를 땐 뿌리 사다리',bg:'v3',p:'성당 기둥 같은 버섯 숲에 빛나는 포자가 눈처럼 내린다. 해를 본 적 없는 심층민의 포자 마을과, 밀하강꾼의 뒷길이 있다.',who:'GDF',cr:[7,8,9]},
+ {k:4,n:'4층 거인의 잠',s:'잠든 거인의 갈비뼈 속',d:'~ 6,800m',y:[45.9,56.3],g:'하루',w:'부족의 밧줄길 2시간',bg:'v4',p:'잠든 거인의 갈비뼈 안쪽에 마을이 있다. 거인을 신처럼 모시는 부족은 위에서 온 사람을 \'잊는 자\'라 부른다.',who:'HPF',cr:[10,11,12]},
+ {k:5,n:'5층 멈춘 시계 협곡',s:'톱니 협곡, 공중에 멈춘 폭포',d:'~ 8,600m',y:[56.3,70],g:'3시간',w:'은종을 울리고 15분 · 오를 땐 두 번',bg:'tower',p:'시간이 멈춘 협곡. 양 끝 종탑의 은종을 울리면 멈춘 시간이 잠깐 흐르고, 그 틈에 지나간다. 이곳에선 잠들 수 없다.',who:'IF',cr:[13,14,15]},
+ {k:6,n:'6층 거꾸로 매달린 도시',s:'천장에 매달린 폐허 도시',d:'~ 10,400m',y:[70,81],g:'없음',w:'30분 · 오를 땐 위로 떨어진다',bg:'library',p:'중력이 거꾸로 걸린 폐허 도시. 서고의 그림자는 잊힌 이름을 끝없이 적는다. 들어서는 순간 유예는 끝나 있다.',who:'JQ',cr:[16,17,18]},
+ {k:7,n:'7층 대호수 레테',s:'끝없는 검은 호수',d:'10,400m ~ 측량 불가',y:[81,96.5],g:'—',w:'오르는 길은 썰물바람뿐',bg:'l7',p:'바닥에 닿은 자들의 호수. 썰물바람에 실려 떠오르면 내려온 모든 층의 기억이 잔향이 된다. 기억을 지켜 돌아온 자는 없다.',who:'',cr:[19,20,21]}
+];
+const chart=$('chart');
+chart.insertAdjacentHTML('beforeend',L.map(l=>`<button class="hot" type="button" data-l="${l.k}" style="top:${l.y[0]}%;height:${l.y[1]-l.y[0]}%" aria-label="${l.n}"></button>`).join(''));
+$('ruler').innerHTML=L.filter(l=>l.k>0).map(l=>`<span style="top:${(l.y[0]+l.y[1])/2}%">${l.k}층 · ${l.d}</span>`).join('');
+const nm=c=>P.find(p=>p.c===c).n;
+function layer(k){const l=L[k];document.querySelectorAll('.hot').forEach(h=>h.classList.toggle('on',+h.dataset.l===k));
+ $('panel').innerHTML=`<div class="ph" style="background-image:url(img/bg/${l.bg}.webp)"><span class="tag">${l.s}</span></div><div class="pb"><h3>${l.n}</h3><div class="depth">깊이 ${l.d}</div><div class="nums"><div>유예<b>${l.g}</b></div><div>길<b style="font-size:15px;line-height:1.5">${l.w}</b></div></div><p>${l.p}</p>${l.who?`<div class="lab">이곳에서 만날 수 있는 사람</div><div class="who">${[...l.who].map(c=>`<button type="button" data-p="${c}"><img src="${img(c,1)}" alt="" loading="lazy">${nm(c)}</button>`).join('')}</div>`:''}${l.cr.length?`<div class="lab">마주칠 것들</div><div class="crs">${l.cr.map(n=>`<figure><img src="img/cr/${n}.webp" alt="${CR[n][0]}" loading="lazy">${CR[n][0]}${CR[n][2]?' ★':''}</figure>`).join('')}</div>`:''}</div>`}
+chart.addEventListener('click',e=>{const h=e.target.closest('.hot');if(h){layer(+h.dataset.l);if(innerWidth<820)$('panel').scrollIntoView({block:'start'})}});
+layer(2);
+
+// ── 기억 법칙
+const G=[['1층',168,'7일'],['2층',72,'3일'],['3층',36,'1일 반'],['4층',24,'하루'],['5층',3,'3시간'],['6층',0,'없음']];
+$('bars').innerHTML=G.map(([a,h,t])=>`<div class="r"><span>${a}</span><div class="t"><i style="width:${Math.max(h/168*100,h?1.5:0)}%"></i></div><b>${t}</b></div>`).join('');
+const M=[['사하에게 처음 냄새를 맡힌 날','괜히 방울 소리에 뒤돌아본다'],['미루의 일기를 같이 찾아 준 밤','이유 없이 그 애 옆이 편하다'],['엘라가 말없이 업고 걸은 뿌리 사다리','등이 따뜻했던 것 같은데, 언제였지']];
+function drawMem(gone){$('mem').innerHTML=M.map(([s,e])=>`<li class="${gone?'gone':''}"><span class="k">${gone?'◇':'◆'}</span><span><span class="s">2층 · ${s}</span> <span class="e">${e}</span></span></li>`).join('')}
+const fmt=h=>`${Math.floor(h/24)}일 ${h%24}시간`;
+$('stay').oninput=()=>{$('stayv').textContent=fmt(+$('stay').value)};
+$('cross').onclick=()=>{const h=+$('stay').value;if(h>72){drawMem(true);$('out').textContent='〔망각〕 유예를 넘겼다. 2층의 일은 전부 그곳에 남았다. 셋은 당신을 처음 보는 얼굴로 맞을 것이다. 다만 이유 모를 반가움은 남는다.'}else{drawMem(false);$('out').textContent=`유예 안이다. 남은 ${fmt(72-h)}. 기억은 전부 함께 올라왔다.`}};
+$('reset').onclick=()=>{drawMem(false);$('out').textContent='';$('stay').value=48;$('stayv').textContent=fmt(48)};
+drawMem(false);
+
+// ── 등불
+const LN=[['흰 등','#f4f0e6','2층까지','견습 등록식','당신 · 미루 · 라스'],['푸른 등','#7fb6ff','4층까지','4층 왕복 기록','시작 시점엔 없음'],['붉은 등','#ff6b6b','5층까지','5층 귀환과 보고서','유리엘 · 베스나'],['검은 등','#c9c2d8','제한 없음','길드장 승인','엘라 · 바르토 · 오른'],['꺼진 등','#7d848e','—','돌아오지 못한 하강자','길드 홀 벽']];
+$('lnames').innerHTML=LN.map(([n,c,d,h,w])=>`<div style="--c:${c}"><b>${n}</b><span>${d} · ${h}</span><em>${w}</em></div>`).join('');
+
+// ── 크리처
+const T=[[1,'1층'],[2,'2층'],[3,'3층'],[4,'4층'],[5,'5층'],[6,'6층'],[7,'7층'],[8,'어느 층에나']];
+const nums=k=>k===8?[22]:[k*3-2,k*3-1,k*3];
+$('crtabs').innerHTML=T.map(([k,t])=>`<button type="button" role="tab" data-t="${k}">${t}</button>`).join('');
+function tab(k){document.querySelectorAll('#crtabs button').forEach(b=>b.classList.toggle('on',+b.dataset.t===k));$('crgrid').innerHTML=nums(k).map(n=>`<figure><img src="img/cr/${n}.webp" alt="${CR[n][0]}" loading="lazy"><figcaption><b>${CR[n][0]}${CR[n][2]?'<small>★ 층의 주인</small>':''}</b><span>${CR[n][1]}</span></figcaption></figure>`).join('')}
+$('crtabs').onclick=e=>{const b=e.target.closest('button');if(b)tab(+b.dataset.t)};
+tab(1);
+
+// ── 꺼진 등: 날마다 조금씩 는다
+{const d0=new Date(2026,11,19),t=new Date();const days=Math.max(0,Math.floor((new Date(t.getFullYear(),t.getMonth(),t.getDate())-d0)/864e5));let n=1247;for(let i=1;i<=days;i++)n+=(i*7919%5===0)?2:(i*31%3===0?1:0);$('lampN').textContent=n.toLocaleString()+'개'}
+// ── 깊이 계기
+const gd=$('gdot'),gn=$('gnum');
+const depth=()=>{const max=document.documentElement.scrollHeight-innerHeight;const r=max>0?scrollY/max:0;gd.style.top=`calc(${r*100}% - 5px)`;{const m=Math.round(r*11600);gn.textContent=r<.06?'에델':m>10400?'측량 불가':`${m.toLocaleString()}m`}};
+addEventListener('scroll',depth,{passive:true});depth();
+}
+</script>
+</body>
+</html>
